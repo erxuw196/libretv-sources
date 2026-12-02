@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 源清单（自建自动更新）",
-  "version": "2026.12.01",
-  "exportedAt": "2026-12-01",
+  "version": "2026.12.02",
+  "exportedAt": "2026-12-02",
   "sources": [
     {
       "name": "量子资源",
@@ -64,6 +64,10 @@
       "url": "https://subocaiji.com/api.php/provide/vod"
     },
     {
+      "name": "蕃茄资源",
+      "url": "https://fqzy.me/api.php/provide/vod"
+    },
+    {
       "name": "精品资源",
       "url": "https://www.jingpinx.com/api.php/provide/vod"
     },
@@ -106,10 +110,6 @@
     {
       "name": "U酷88",
       "url": "https://api.ukuapi88.com/api.php/provide/vod"
-    },
-    {
-      "name": "蕃茄资源",
-      "url": "https://fqzy.me/api.php/provide/vod"
     },
     {
       "name": "蜜源",
