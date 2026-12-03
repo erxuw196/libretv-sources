@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 源清单（自建自动更新）",
-  "version": "2026.12.02",
-  "exportedAt": "2026-12-02",
+  "version": "2026.12.03",
+  "exportedAt": "2026-12-03",
   "sources": [
     {
       "name": "量子资源",
