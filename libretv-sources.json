@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 源清单（自建自动更新）",
-  "version": "2026.12.05",
-  "exportedAt": "2026-12-05",
+  "version": "2026.12.06",
+  "exportedAt": "2026-12-06",
   "sources": [
     {
       "name": "量子资源",
@@ -214,10 +214,6 @@
     {
       "name": "hongniu3",
       "url": "https://www.hongniuzy3.com/api.php/provide/vod"
-    },
-    {
-      "name": "电影天堂",
-      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json/?ac=list"
     },
     {
       "name": "天堂",
