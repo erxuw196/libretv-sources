@@ -32,6 +32,14 @@
       "url": "https://155api.com/api.php/provide/vod"
     },
     {
+      "name": "蕃茄资源",
+      "url": "https://fqzy.me/api.php/provide/vod"
+    },
+    {
+      "name": "精品资源",
+      "url": "https://www.jingpinx.com/api.php/provide/vod"
+    },
+    {
       "name": "非凡资源",
       "url": "https://api.ffzyapi.com/api.php/provide/vod"
     },
@@ -62,14 +70,6 @@
     {
       "name": "速播",
       "url": "https://subocaiji.com/api.php/provide/vod"
-    },
-    {
-      "name": "蕃茄资源",
-      "url": "https://fqzy.me/api.php/provide/vod"
-    },
-    {
-      "name": "精品资源",
-      "url": "https://www.jingpinx.com/api.php/provide/vod"
     },
     {
       "name": "电影天堂",
