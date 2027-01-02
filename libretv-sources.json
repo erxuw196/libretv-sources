@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 源清单（自建自动更新）",
-  "version": "2026.12.31",
-  "exportedAt": "2026-12-31",
+  "version": "2027.01.02",
+  "exportedAt": "2027-01-02",
   "sources": [
     {
       "name": "量子资源",
@@ -126,6 +126,10 @@
     {
       "name": "乐播资源",
       "url": "https://lbapi9.com/api.php/provide/vod"
+    },
+    {
+      "name": "猫眼资源",
+      "url": "https://api.maoyanapi.top/api.php/provide/vod"
     },
     {
       "name": "cms_bfzy2",
